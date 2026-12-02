@@ -17,6 +17,10 @@
 "url": "https://xyezy.com/api.php/provide/vod/?ac=list",      
 "name": "🎄福利2"    
 },
+      {      
+"url": "https://jipinvip1.com/api.php/provide/vod/?ac=list",      
+"name": "🎄福利3"    
+},
   
 {"url": "https://raw.githubusercontent.com/tjyu010/tvbox/refs/heads/main/0304.json","name": "0304"},
   {"url": "https://raw.githubusercontent.com/tjyu010/tvbox/main/18.json","name": "TJ18"},
