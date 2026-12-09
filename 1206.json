@@ -58,6 +58,6 @@
 {"key":"api.apilyzy.com","name":"成人27","type":1,"api":"https://xyezy.com/api.php/provide/vod/at/xml/","playUrl":"json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"Accept":"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7","User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"},"jar":"https://g.blfrp.cn/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jar/pg.jar;md5;988ca838860b1f359a048e2b177cd8a0"},
 {"key":"push_agent","name":"推送","type":3,"api":"csp_Push","searchable":1,"changeable":0,"ext":"https://g.blfrp.cn/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/lib/token.json","jar":"https://g.blfrp.cn/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jar/pg.jar;md5;988ca838860b1f359a048e2b177cd8a0"}
   ],
-  "spider": "https://g.blfrp.cn/https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/PG/pg.jar",
+  "spider": "https://raw.githubusercontent.com/tjyu010/tvbox/refs/heads/main/jar/pg.jar",
   "wallpaper": "http://饭太硬.top/深色壁纸/api.php"
 }
